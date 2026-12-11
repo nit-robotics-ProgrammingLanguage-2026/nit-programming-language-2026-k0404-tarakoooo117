@@ -6,10 +6,9 @@ int main(void) {
 
     scanf("%d", &x);
 
-    result = 1.0 / (x + 100);
+    result = 1.0 / ((double)x + 100);
 
     printf("%.15f\n", result);
 
     return 0;
 }
-
